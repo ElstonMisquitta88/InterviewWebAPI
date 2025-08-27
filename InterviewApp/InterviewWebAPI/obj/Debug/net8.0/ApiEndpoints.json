@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "InterviewWebAPI.Controllers.NotificationController",
+    "Method": "Notify",
+    "RelativePath": "api/Notification/notify",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
